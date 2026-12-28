@@ -1,1 +1,1 @@
-# PokemonTretta-v1
+# Tretta-scanner
